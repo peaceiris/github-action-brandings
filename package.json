@@ -10,7 +10,7 @@
   "author": "",
   "license": "MIT",
   "devDependencies": {
-    "stylelint": "^11.0.0",
+    "stylelint": "^16.25.0",
     "stylelint-config-recommended": "^3.0.0"
   }
 }
